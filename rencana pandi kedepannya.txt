@@ -1,0 +1,3 @@
+belajar networking lanjutan
+belajar cloud aws
+explore ubuntu
